@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:42:49Z",
+  "updated": "2026-11-30T11:44:26Z",
   "promotions": {
     "e_3157": {
       "id": "e_3157",
@@ -13,14 +13,13 @@
       "buyTo": "2026-12-31",
       "registerFrom": null,
       "registerBy": null,
-      "articleCount": 12052,
+      "articleCount": 11967,
       "watched": [
         "11128258791",
-        "11128346052",
         "11128656509"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T05:42:49Z",
+      "lastSeen": "2026-11-30T11:44:26Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -44,7 +43,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T05:42:49Z",
+      "lastSeen": "2026-11-30T11:44:26Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -66,7 +65,7 @@
       "articleCount": 87,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T05:42:49Z",
+      "lastSeen": "2026-11-30T11:44:26Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -90,7 +89,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T05:42:49Z",
+      "lastSeen": "2026-11-30T11:44:26Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -112,7 +111,7 @@
       "articleCount": 4,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T05:42:49Z",
+      "lastSeen": "2026-11-30T11:44:26Z",
       "active": true,
       "sameInvoice": false,
       "amountSource": "pdf",
@@ -159,7 +158,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11129004771-gq55ls03hwuxzg-the-frame-pro-ls03hw-4k-vision-ai-smart-tv-2026-neo-qled-tv.html",
           "watched": false,
-          "price": 1175,
+          "price": 1318.9,
           "priceSource": "online"
         },
         {
@@ -174,7 +173,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11129007771-gq85ls03hwuxzg-the-frame-pro-ls03hw-4k-vision-ai-smart-tv-2026-neo-qled-tv.html",
           "watched": false,
-          "price": 3239,
+          "price": 3199,
           "priceSource": "online"
         }
       ],
@@ -196,7 +195,7 @@
       "articleCount": 8,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T05:42:49Z",
+      "lastSeen": "2026-11-30T11:44:26Z",
       "active": true,
       "sameInvoice": true,
       "amountSource": "pdf",
