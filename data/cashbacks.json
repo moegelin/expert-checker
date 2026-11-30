@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:44:26Z",
+  "updated": "2026-11-30T17:44:34Z",
   "promotions": {
     "e_3157": {
       "id": "e_3157",
@@ -19,7 +19,7 @@
         "11128656509"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T11:44:26Z",
+      "lastSeen": "2026-11-30T17:44:34Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -43,7 +43,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T11:44:26Z",
+      "lastSeen": "2026-11-30T17:44:34Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -65,7 +65,7 @@
       "articleCount": 87,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T11:44:26Z",
+      "lastSeen": "2026-11-30T17:44:34Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -89,7 +89,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T11:44:26Z",
+      "lastSeen": "2026-11-30T17:44:34Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -111,7 +111,7 @@
       "articleCount": 4,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T11:44:26Z",
+      "lastSeen": "2026-11-30T17:44:34Z",
       "active": true,
       "sameInvoice": false,
       "amountSource": "pdf",
@@ -195,7 +195,7 @@
       "articleCount": 8,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-11-30T11:44:26Z",
+      "lastSeen": "2026-11-30T17:44:34Z",
       "active": true,
       "sameInvoice": true,
       "amountSource": "pdf",
