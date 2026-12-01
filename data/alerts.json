@@ -373,6 +373,17 @@
       "text": "Philips 65OLED951: 2 349 € shipped (was 2 629,85 €) · expert Octomedia Rastatt, 545 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128346052-65oled951-oled-tv.html?branch_id=e_1907585",
       "sent": true
+    },
+    {
+      "id": "2026-12-01T17:45:06Z:cashback",
+      "time": "2026-12-01T17:45:06Z",
+      "kind": "cashback",
+      "webcode": null,
+      "storeId": null,
+      "title": "New extra",
+      "text": "New extra: Ticket nach Barcelona (Philips): amount unknown, buy until 2027-02-28, register by 2027-03-07, watched: 11128346052",
+      "url": "https://www.philips.de/fcb-gewinnspiel",
+      "sent": true
     }
   ],
   "state": {
@@ -390,7 +401,7 @@
         "distanceKm": 545.1,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-01T15:44:02Z"
+        "scan": "2026-12-01T17:45:06Z"
       },
       "11128378730": {
         "total": 3278.9,
@@ -416,7 +427,7 @@
         "distanceKm": null,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-01T15:44:02Z"
+        "scan": "2026-12-01T17:45:06Z"
       },
       "11128258791": {
         "total": 1199,
@@ -457,6 +468,9 @@
       "e_4294": {
         "new": "2026-11-24T17:58:58Z",
         "amounts": "2026-11-24T17:58:58Z"
+      },
+      "e_4348": {
+        "new": "2026-12-01T17:45:06Z"
       }
     }
   }

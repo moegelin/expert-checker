@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:43:10Z",
+  "updated": "2026-12-01T17:45:06Z",
   "promotions": {
     "e_3157": {
       "id": "e_3157",
@@ -19,7 +19,7 @@
         "11128656509"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T11:43:10Z",
+      "lastSeen": "2026-12-01T17:45:06Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -43,7 +43,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T11:43:10Z",
+      "lastSeen": "2026-12-01T17:45:06Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -65,7 +65,7 @@
       "articleCount": 87,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T11:43:10Z",
+      "lastSeen": "2026-12-01T17:45:06Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -89,7 +89,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T11:43:10Z",
+      "lastSeen": "2026-12-01T17:45:06Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -111,7 +111,7 @@
       "articleCount": 4,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T11:43:10Z",
+      "lastSeen": "2026-12-01T17:45:06Z",
       "active": true,
       "sameInvoice": false,
       "amountSource": "pdf",
@@ -195,7 +195,7 @@
       "articleCount": 8,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T11:43:10Z",
+      "lastSeen": "2026-12-01T17:45:06Z",
       "active": true,
       "sameInvoice": true,
       "amountSource": "pdf",
@@ -398,6 +398,30 @@
       "firstSeen": "2026-11-25T07:28:32Z",
       "lastSeen": "2026-11-29T17:48:52Z",
       "active": false,
+      "sameInvoice": null,
+      "amountSource": "none",
+      "devices": [],
+      "soundbars": []
+    },
+    "e_4348": {
+      "id": "e_4348",
+      "kind": "extra",
+      "title": "Ticket nach Barcelona",
+      "text": "Jetzt Ambilight TV kaufen und 1 von 10 Barcelona-Reisen inklusive 2 VIP-Tickets für ein FC Barcelona Spiel gewinnen! So funktioniert es: Kaufe zwischen dem 01.12.2026 und 28.02.2027 einen teilnehmenden Ambilight TV. Registriere Dich bis zum 07.03.2027 unter www.philips.de/fcb-gewinnspiel und lade den Kaufbeleg hoch. Dann bist Du automatisch im Lostopf und mit etwas Glück gewinnst Du 2 Tickets für ein Match des FC Barcelona und zusätzlich einen Hotelgutschein im Wert von 500 €. Zu den Teilnahmebedingungen",
+      "url": "https://www.philips.de/fcb-gewinnspiel",
+      "pdfUrl": "https://cdn.expert.de/e2/98/79/5f9573ddc99fc7b0dab44efd18a2cb6207/Teilnahmebedingungen_FC_Barcelona_Gewinnspiel_DACH_26_FINAL.pdf.pdf",
+      "brand": "Philips",
+      "buyFrom": "2026-12-01",
+      "buyTo": "2027-02-28",
+      "registerFrom": null,
+      "registerBy": "2027-03-07",
+      "articleCount": 65,
+      "watched": [
+        "11128346052"
+      ],
+      "firstSeen": "2026-12-01T17:45:06Z",
+      "lastSeen": "2026-12-01T17:45:06Z",
+      "active": true,
       "sameInvoice": null,
       "amountSource": "none",
       "devices": [],
