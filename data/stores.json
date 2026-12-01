@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-24T09:43:19Z",
-  "count": 348,
+  "updated": "2026-12-01T09:43:18Z",
+  "count": 344,
   "location": {
     "zip": "14167",
     "lat": 52.5167,
@@ -3490,7 +3490,7 @@
       "lat": 50.4210733,
       "lng": 10.7112049,
       "online": false,
-      "canUseShop": false,
+      "canUseShop": true,
       "decentralizedShop": false,
       "distanceKm": 298.3
     },
@@ -3703,20 +3703,6 @@
       "canUseShop": true,
       "decentralizedShop": true,
       "distanceKm": 468.1
-    },
-    {
-      "id": "e_28570377",
-      "expId": "28570377",
-      "name": "expert Herfort",
-      "city": "Bergisch Gladbach",
-      "zip": "51465",
-      "street": "Richard-Zanders-Str. 11",
-      "lat": 50.9843146,
-      "lng": 7.1231141,
-      "online": false,
-      "canUseShop": true,
-      "decentralizedShop": true,
-      "distanceKm": 464.3
     },
     {
       "id": "e_28713528",
@@ -4041,20 +4027,6 @@
       "distanceKm": 289.1
     },
     {
-      "id": "e_32354099",
-      "expId": "32354099",
-      "name": "expert Schmalkalden",
-      "city": "Schmalkalden",
-      "zip": "98574",
-      "street": "Haindorfsgasse 3",
-      "lat": 50.7213081,
-      "lng": 10.4484435,
-      "online": false,
-      "canUseShop": true,
-      "decentralizedShop": false,
-      "distanceKm": 285.2
-    },
-    {
       "id": "e_32410034",
       "expId": "32410034",
       "name": "ESC",
@@ -4195,20 +4167,6 @@
       "distanceKm": 21.1
     },
     {
-      "id": "e_34511885",
-      "expId": "34511885",
-      "name": "expert klein",
-      "city": "Losheim am See",
-      "zip": "66679",
-      "street": "Haagstr. 60",
-      "lat": 49.5122525,
-      "lng": 6.7565872,
-      "online": false,
-      "canUseShop": true,
-      "decentralizedShop": true,
-      "distanceKm": 572.0
-    },
-    {
       "id": "e_34511886",
       "expId": "34511886",
       "name": "expert klein",
@@ -4233,7 +4191,7 @@
       "lng": 7.1374449,
       "online": false,
       "canUseShop": true,
-      "decentralizedShop": true,
+      "decentralizedShop": false,
       "distanceKm": 553.8
     },
     {
@@ -4559,20 +4517,6 @@
       "distanceKm": 484.3
     },
     {
-      "id": "e_39923995",
-      "expId": "39923995",
-      "name": "expert klein",
-      "city": "Kaiserslautern",
-      "zip": "67663",
-      "street": "Merkurstraße 57",
-      "lat": 49.4400771,
-      "lng": 7.7091827,
-      "online": false,
-      "canUseShop": true,
-      "decentralizedShop": true,
-      "distanceKm": 524.9
-    },
-    {
       "id": "e_39962719",
       "expId": "39962719",
       "name": "expert Walsrode",
@@ -4627,20 +4571,6 @@
       "canUseShop": true,
       "decentralizedShop": true,
       "distanceKm": 427.1
-    },
-    {
-      "id": "e_40696704",
-      "expId": "40696704",
-      "name": "expert klein",
-      "city": "Marktheidenfeld",
-      "zip": "97828",
-      "street": "Äußerer Ring 53",
-      "lat": 49.847773534643,
-      "lng": 9.6137746384582,
-      "online": false,
-      "canUseShop": true,
-      "decentralizedShop": true,
-      "distanceKm": 397.0
     },
     {
       "id": "e_40757250",
@@ -4795,6 +4725,20 @@
       "canUseShop": true,
       "decentralizedShop": true,
       "distanceKm": 234.6
+    },
+    {
+      "id": "e_41457806",
+      "expId": "41457806",
+      "name": "klein Bergisch Gladbach",
+      "city": "Bergisch Gladbach",
+      "zip": "51465",
+      "street": "Richard-Zanders-Str. 11",
+      "lat": 50.9843146,
+      "lng": 7.1231141,
+      "online": false,
+      "canUseShop": true,
+      "decentralizedShop": true,
+      "distanceKm": 464.3
     },
     {
       "id": "e_7841751",
