@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:58:53Z",
+  "updated": "2026-12-01T11:43:10Z",
   "promotions": {
     "e_3157": {
       "id": "e_3157",
@@ -13,13 +13,13 @@
       "buyTo": "2026-12-31",
       "registerFrom": null,
       "registerBy": null,
-      "articleCount": 11967,
+      "articleCount": 11914,
       "watched": [
         "11128258791",
         "11128656509"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T05:58:53Z",
+      "lastSeen": "2026-12-01T11:43:10Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -43,7 +43,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T05:58:53Z",
+      "lastSeen": "2026-12-01T11:43:10Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -65,7 +65,7 @@
       "articleCount": 87,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T05:58:53Z",
+      "lastSeen": "2026-12-01T11:43:10Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -89,7 +89,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T05:58:53Z",
+      "lastSeen": "2026-12-01T11:43:10Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -111,7 +111,7 @@
       "articleCount": 4,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T05:58:53Z",
+      "lastSeen": "2026-12-01T11:43:10Z",
       "active": true,
       "sameInvoice": false,
       "amountSource": "pdf",
@@ -195,7 +195,7 @@
       "articleCount": 8,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T05:58:53Z",
+      "lastSeen": "2026-12-01T11:43:10Z",
       "active": true,
       "sameInvoice": true,
       "amountSource": "pdf",
@@ -212,8 +212,8 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128360730-k-65xr8m25b-bravia-8-ii-oled-tv.html",
           "watched": false,
-          "price": null,
-          "priceSource": null
+          "price": 2049,
+          "priceSource": "online"
         },
         {
           "articleId": "e_944797",
@@ -227,8 +227,8 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128361730-k-55xr8m25bp-bravia-8-ii-oled-tv.html",
           "watched": false,
-          "price": null,
-          "priceSource": null
+          "price": 1699,
+          "priceSource": "online"
         },
         {
           "articleId": "e_973653",
@@ -272,7 +272,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128376730-k85xr75m2pb-bravia-7-ii-rgb-led.html",
           "watched": false,
-          "price": 2468.9,
+          "price": 2389,
           "priceSource": "online"
         },
         {
@@ -287,8 +287,8 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128377730-k98xr75m2pb-bravia-7-ii-rgb-led.html",
           "watched": false,
-          "price": null,
-          "priceSource": null
+          "price": 4349,
+          "priceSource": "online"
         },
         {
           "articleId": "e_974292",
@@ -317,8 +317,8 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128403730-k75xr79m2pb-bravia-7-ii-true-rgb-tv.html",
           "watched": false,
-          "price": null,
-          "priceSource": null
+          "price": 2349,
+          "priceSource": "online"
         }
       ],
       "soundbars": [
