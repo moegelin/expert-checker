@@ -351,24 +351,35 @@
       "text": "11128656509: 1 679,83 € pickup (was 1 759,73 €) · expert Brandenburg Brandenburg an der Havel, 55 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_2261060",
       "sent": true
+    },
+    {
+      "id": "2026-12-01T07:56:36Z:price:11128346052:e_18323570",
+      "time": "2026-12-01T07:56:36Z",
+      "kind": "price",
+      "webcode": "11128346052",
+      "storeId": "e_18323570",
+      "title": "Price drop",
+      "text": "Philips 65OLED951: 2 629,85 € shipped (was 4 278,90 €) · expert Dinslaken, 467 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128346052-65oled951-oled-tv.html?branch_id=e_18323570",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
-      "price:11128346052": "2026-11-29T05:55:34Z",
+      "price:11128346052": "2026-12-01T07:56:36Z",
       "failure:run": "2026-11-27T05:54:13Z",
       "price:11128258791": "2026-11-28T09:42:52Z",
       "price:11128656509": "2026-11-29T05:55:34Z"
     },
     "prices": {
       "11128346052": {
-        "total": 4278.9,
+        "total": 2629.85,
         "path": "shipped",
         "storeId": "e_18323570",
         "distanceKm": 467.4,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-01T05:58:53Z"
+        "scan": "2026-12-01T07:56:36Z"
       },
       "11128378730": {
         "total": 3278.9,
@@ -399,11 +410,11 @@
       "11128258791": {
         "total": 1199,
         "path": "shipped",
-        "storeId": "e_32472581",
-        "distanceKm": 24.7,
+        "storeId": "e_18751463",
+        "distanceKm": 102.8,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-01T05:58:53Z"
+        "scan": "2026-12-01T07:56:36Z"
       }
     },
     "target": {},
