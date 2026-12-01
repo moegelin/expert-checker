@@ -384,6 +384,17 @@
       "text": "New extra: Ticket nach Barcelona (Philips): amount unknown, buy until 2027-02-28, register by 2027-03-07, watched: 11128346052",
       "url": "https://www.philips.de/fcb-gewinnspiel",
       "sent": true
+    },
+    {
+      "id": "2026-12-01T19:44:07Z:price:11128656509:e_1907013",
+      "time": "2026-12-01T19:44:07Z",
+      "kind": "price",
+      "webcode": "11128656509",
+      "storeId": "e_1907013",
+      "title": "Price drop",
+      "text": "11128656509: 1 738,86 € shipped (was 1 799 €) · expert Pötzsch Bad Liebenwerda, 111 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_1907013",
+      "sent": true
     }
   ],
   "state": {
@@ -391,7 +402,7 @@
       "price:11128346052": "2026-12-01T15:44:02Z",
       "failure:run": "2026-11-27T05:54:13Z",
       "price:11128258791": "2026-11-28T09:42:52Z",
-      "price:11128656509": "2026-11-29T05:55:34Z"
+      "price:11128656509": "2026-12-01T19:44:07Z"
     },
     "prices": {
       "11128346052": {
@@ -421,13 +432,13 @@
         "scan": "2026-11-24T17:42:40Z"
       },
       "11128656509": {
-        "total": 1799,
+        "total": 1738.86,
         "path": "shipped",
-        "storeId": "e_2879130",
-        "distanceKm": null,
+        "storeId": "e_1907013",
+        "distanceKm": 111.2,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-01T17:45:06Z"
+        "scan": "2026-12-01T19:44:07Z"
       },
       "11128258791": {
         "total": 1199,
