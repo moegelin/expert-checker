@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:45:06Z",
+  "updated": "2026-12-02T05:43:48Z",
   "promotions": {
     "e_3157": {
       "id": "e_3157",
@@ -19,7 +19,7 @@
         "11128656509"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T17:45:06Z",
+      "lastSeen": "2026-12-02T05:43:48Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -43,7 +43,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T17:45:06Z",
+      "lastSeen": "2026-12-02T05:43:48Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -65,7 +65,7 @@
       "articleCount": 87,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T17:45:06Z",
+      "lastSeen": "2026-12-02T05:43:48Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -89,7 +89,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T17:45:06Z",
+      "lastSeen": "2026-12-02T05:43:48Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -111,7 +111,7 @@
       "articleCount": 4,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T17:45:06Z",
+      "lastSeen": "2026-12-02T05:43:48Z",
       "active": true,
       "sameInvoice": false,
       "amountSource": "pdf",
@@ -195,7 +195,7 @@
       "articleCount": 8,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-01T17:45:06Z",
+      "lastSeen": "2026-12-02T05:43:48Z",
       "active": true,
       "sameInvoice": true,
       "amountSource": "pdf",
@@ -420,7 +420,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-12-01T17:45:06Z",
-      "lastSeen": "2026-12-01T17:45:06Z",
+      "lastSeen": "2026-12-02T05:43:48Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -530,7 +530,7 @@
         }
       ],
       "sameInvoice": true,
-      "parsed": "2026-11-24T17:58:58Z"
+      "parsed": "2026-12-02T05:43:48Z"
     },
     "https://cdn.expert.de/0a/23/31/2fc735b8c5ca67628941cb3cbe66acce40/SEG_VSX_The_Frame_Pro_Deals_TNBs.pdf.pdf": {
       "layout": "samsung",
@@ -570,7 +570,7 @@
       ],
       "bars": [],
       "sameInvoice": false,
-      "parsed": "2026-11-24T17:58:58Z"
+      "parsed": "2026-12-02T05:43:48Z"
     }
   },
   "warnings": []
