@@ -395,24 +395,35 @@
       "text": "11128656509: 1 738,86 € shipped (was 1 799 €) · expert Pötzsch Bad Liebenwerda, 111 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_1907013",
       "sent": true
+    },
+    {
+      "id": "2026-12-02T19:43:02Z:price:11128346052:e_34627162",
+      "time": "2026-12-02T19:43:02Z",
+      "kind": "price",
+      "webcode": "11128346052",
+      "storeId": "e_34627162",
+      "title": "Price drop",
+      "text": "Philips 65OLED951: 2 279 € shipped (was 2 349 €) · ESC Berlin, 4 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128346052-65oled951-oled-tv.html?branch_id=e_34627162",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
-      "price:11128346052": "2026-12-01T15:44:02Z",
+      "price:11128346052": "2026-12-02T19:43:02Z",
       "failure:run": "2026-11-27T05:54:13Z",
       "price:11128258791": "2026-11-28T09:42:52Z",
       "price:11128656509": "2026-12-01T19:44:07Z"
     },
     "prices": {
       "11128346052": {
-        "total": 2349,
+        "total": 2279,
         "path": "shipped",
-        "storeId": "e_1907585",
-        "distanceKm": 545.1,
+        "storeId": "e_34627162",
+        "distanceKm": 4.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-01T17:45:06Z"
+        "scan": "2026-12-02T19:43:02Z"
       },
       "11128378730": {
         "total": 3278.9,
@@ -443,11 +454,11 @@
       "11128258791": {
         "total": 1278.9,
         "path": "shipped",
-        "storeId": "e_1907435",
-        "distanceKm": 442.0,
+        "storeId": "e_32410034",
+        "distanceKm": 31.2,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-02T17:43:25Z"
+        "scan": "2026-12-02T19:43:02Z"
       }
     },
     "target": {},
