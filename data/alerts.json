@@ -441,13 +441,13 @@
         "scan": "2026-12-02T05:43:48Z"
       },
       "11128258791": {
-        "total": 1199,
+        "total": 1278.9,
         "path": "shipped",
-        "storeId": "e_18751463",
-        "distanceKm": 102.8,
+        "storeId": "e_1907435",
+        "distanceKm": 442.0,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-01T13:44:54Z"
+        "scan": "2026-12-02T17:43:25Z"
       }
     },
     "target": {},
