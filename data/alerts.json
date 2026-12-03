@@ -406,6 +406,17 @@
       "text": "Philips 65OLED951: 2 279 € shipped (was 2 349 €) · ESC Berlin, 4 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128346052-65oled951-oled-tv.html?branch_id=e_34627162",
       "sent": true
+    },
+    {
+      "id": "2026-12-03T05:54:40Z:cashback",
+      "time": "2026-12-03T05:54:40Z",
+      "kind": "cashback",
+      "webcode": null,
+      "storeId": null,
+      "title": "Cashback ends soon",
+      "text": "Ends in 3 days: Samsung Cashback (Samsung): 130–250 €, buy until 2026-12-06, register by 2026-12-20",
+      "url": "https://samsung.de/theframeprodeals",
+      "sent": true
     }
   ],
   "state": {
@@ -458,7 +469,7 @@
         "distanceKm": 31.2,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-02T19:43:02Z"
+        "scan": "2026-12-03T05:54:40Z"
       }
     },
     "target": {},
@@ -485,7 +496,8 @@
       },
       "e_4288": {
         "new": "2026-11-24T17:58:58Z",
-        "amounts": "2026-11-24T17:58:58Z"
+        "amounts": "2026-11-24T17:58:58Z",
+        "ending": "2026-12-03T05:54:40Z"
       },
       "e_4294": {
         "new": "2026-11-24T17:58:58Z",
