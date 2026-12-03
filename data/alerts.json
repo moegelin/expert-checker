@@ -428,6 +428,17 @@
       "text": "11128656509: 1 799 € pickup (was 1 899 €) · expert im famila Falkensee, 21 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_34427425",
       "sent": true
+    },
+    {
+      "id": "2026-12-03T17:42:47Z:price:11128656509:e_1907323",
+      "time": "2026-12-03T17:42:47Z",
+      "kind": "price",
+      "webcode": "11128656509",
+      "storeId": "e_1907323",
+      "title": "Price drop",
+      "text": "11128656509: 1 583,20 € shipped (was 1 799 €) · expert Media-Park  Steinfurt, 414 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_1907323",
+      "sent": true
     }
   ],
   "state": {
@@ -435,7 +446,7 @@
       "price:11128346052": "2026-12-02T19:43:02Z",
       "failure:run": "2026-11-27T05:54:13Z",
       "price:11128258791": "2026-11-28T09:42:52Z",
-      "price:11128656509": "2026-12-03T09:43:02Z"
+      "price:11128656509": "2026-12-03T17:42:47Z"
     },
     "prices": {
       "11128346052": {
@@ -465,13 +476,13 @@
         "scan": "2026-11-24T17:42:40Z"
       },
       "11128656509": {
-        "total": 1799,
-        "path": "pickup",
-        "storeId": "e_34427425",
-        "distanceKm": 21.1,
+        "total": 1583.2,
+        "path": "shipped",
+        "storeId": "e_1907323",
+        "distanceKm": 414.4,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-03T15:42:45Z"
+        "scan": "2026-12-03T17:42:47Z"
       },
       "11128258791": {
         "total": 1278.9,
@@ -480,7 +491,7 @@
         "distanceKm": 442.0,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-03T15:42:45Z"
+        "scan": "2026-12-03T17:42:47Z"
       }
     },
     "target": {},
