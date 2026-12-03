@@ -417,6 +417,17 @@
       "text": "Ends in 3 days: Samsung Cashback (Samsung): 130–250 €, buy until 2026-12-06, register by 2026-12-20",
       "url": "https://samsung.de/theframeprodeals",
       "sent": true
+    },
+    {
+      "id": "2026-12-03T09:43:02Z:price:11128656509:e_34427425",
+      "time": "2026-12-03T09:43:02Z",
+      "kind": "price",
+      "webcode": "11128656509",
+      "storeId": "e_34427425",
+      "title": "Price drop",
+      "text": "11128656509: 1 799 € pickup (was 1 899 €) · expert im famila Falkensee, 21 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_34427425",
+      "sent": true
     }
   ],
   "state": {
@@ -424,7 +435,7 @@
       "price:11128346052": "2026-12-02T19:43:02Z",
       "failure:run": "2026-11-27T05:54:13Z",
       "price:11128258791": "2026-11-28T09:42:52Z",
-      "price:11128656509": "2026-12-01T19:44:07Z"
+      "price:11128656509": "2026-12-03T09:43:02Z"
     },
     "prices": {
       "11128346052": {
@@ -454,22 +465,22 @@
         "scan": "2026-11-24T17:42:40Z"
       },
       "11128656509": {
-        "total": 1899,
-        "path": "shipped",
-        "storeId": "e_1906928",
-        "distanceKm": 122.8,
+        "total": 1799,
+        "path": "pickup",
+        "storeId": "e_34427425",
+        "distanceKm": 21.1,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-03T08:25:58Z"
+        "scan": "2026-12-03T09:43:02Z"
       },
       "11128258791": {
         "total": 1278.9,
         "path": "shipped",
-        "storeId": "e_1907390",
-        "distanceKm": 245.0,
+        "storeId": "e_1906858",
+        "distanceKm": 400.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-03T08:25:58Z"
+        "scan": "2026-12-03T09:43:02Z"
       }
     },
     "target": {},
