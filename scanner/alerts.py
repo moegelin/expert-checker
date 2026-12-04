@@ -73,7 +73,10 @@ class Alerts:
 
     def product_rules(self, record, by_id, min_drop=DEFAULT_MIN_DROP):
         webcode = record["webcode"]
-        label = record.get("label") or record.get("name") or webcode
+        # A label that is only the webcode (watchlist entry without a label) loses to the scanned name.
+        label = record.get("label")
+        if not label or label == webcode:
+            label = record.get("name") or webcode
         current = effective(record)
         usable = current is not None and not (record.get("scan") or {}).get("incomplete") and not current["unknown"]
         if usable:
@@ -150,7 +153,10 @@ class Alerts:
         or its best effective accessory price drops by 20 €. The state holds discount and best effective
         price per bundle."""
         webcode = record["webcode"]
-        label = record.get("label") or record.get("name") or webcode
+        # A label that is only the webcode (watchlist entry without a label) loses to the scanned name.
+        label = record.get("label")
+        if not label or label == webcode:
+            label = record.get("name") or webcode
         bundles = {}
         for s in record.get("sets") or []:
             store = by_id.get(s["storeId"]) or {}

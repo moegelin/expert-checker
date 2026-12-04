@@ -268,7 +268,7 @@ function enrich(cfg) {
     atTarget: target != null && best != null && best <= target,
     toTarget: target != null && best != null ? round2(best - target) : null,
     delta, chg30, min30, max30, series, hist,
-    inR: offers.filter(o => o.inRange).sort((a, b) => a.distanceKm - b.distanceKm),
+    inR: offers.filter(o => o.inRange).sort((a, b) => (a.pickup == null ? 1e9 : a.pickup) - (b.pickup == null ? 1e9 : b.pickup) || a.distanceKm - b.distanceKm),
     far: offers.filter(o => !o.s.online && !o.inRange && o.shipped != null).sort(byTotal("shipped")),
     on: offers.find(o => o.s.online) || null,
     sets: rec.sets || [],
@@ -294,17 +294,17 @@ function ledger(p, big) {
   const rows = [], o = p.bestOff, k = p.bestKind;
   if (!o) rows.push(lr("Kein Angebot", `weder Versand noch ein Markt im Umkreis von ${p.radius} km`, "", "alt"));
   else if (p.cb) {
-    rows.push(lr(`${I.check}${label(k)}${dispBadge(o)}`, `${sub(o, k)}, ohne Cashback`, money(p.gross), "first"));
+    rows.push(lr(`${label(k)}${dispBadge(o)}`, `${sub(o, k)}, ohne Cashback`, money(p.gross), "first"));
     rows.push(lr(`${esc(p.off.brand)} Cashback`, `Kauf bis ${p.off.to}, registrieren bis ${p.off.regBy}${p.off.amountDouble ? `, ${eur0(p.off.amountDouble)} mit Soundbar` : ""}`, `− ${eur0(p.cb)}`, "cash"));
     rows.push(lr("Dein Preis inkl. Cashback", big ? `${label(k)} bei ${esc(storeName(o.s))}` : "", money(p.best), `main ${p.good ? "ok" : ""}`));
   } else {
-    rows.push(lr(`${I.check}${label(k)}${dispBadge(o)}`, `${sub(o, k)}, ${p.off ? "ohne Cashback" : "kein Cashback"}`, money(p.best), `main ${p.good ? "ok" : ""}`));
+    rows.push(lr(`${label(k)}${dispBadge(o)}`, `${sub(o, k)}, ${p.off ? "ohne Cashback" : "kein Cashback"}`, money(p.best), `main ${p.good ? "ok" : ""}`));
     if (p.off) rows.push(lr(`${esc(p.off.brand)} Cashback`, `Betrag für dieses Modell unbekannt, Kauf bis ${p.off.to}`, "", "cash"));
   }
   const ak = k === "pick" ? "ship" : "pick", a = ak === "ship" ? p.ship : p.pick;
   if (a) rows.push(lr(`${label(ak)}${dispBadge(a)}`, `${sub(a, ak)}${p.cb ? `, mit Cashback ${money(ak === "ship" ? p.shipEff : p.pickEff)}` : ""}`, money(ak === "ship" ? a.shipped : a.pickup), "alt"));
   else if (o) rows.push(lr(label(ak), ak === "ship" ? "niemand verschickt gerade" : `kein Markt im Umkreis von ${p.radius} km`, "", "alt"));
-  if (p.disp) rows.push(lr(esc(p.disp.displayType), `nicht im Preis: ${sub(p.disp, p.disp.path)}`, money(p.disp.total), "disp"));
+  if (p.disp) rows.push(lr(esc(p.disp.displayType), sub(p.disp, p.disp.path), money(p.disp.total), "disp"));
   (big ? p.groups : p.groups.slice(0, 1)).forEach(g => {
     const x = g.best, eff = x.accessoryEffective;
     rows.push(lr(`Set mit ${esc(shortAcc(g.accessory))}`, `nicht im Preis: im selben Warenkorb bei ${esc(storeName(x.s))}${x.s.online ? "" : ` (${km(x.distanceKm)})`} kostet das Zubehör ${money(eff)} statt ${money(round2(eff + x.discount))}${g.count > 1 ? `, bei ${g.count} Märkten` : ""}${big && x.validTo ? `, bis ${esc(x.validTo)}` : ""}`, `− ${eur0(x.discount)}`, "set"));
@@ -341,7 +341,7 @@ function extOf(p) {
   const cash = p.off ? `<div class="xd cash">${I.cash}<span>${p.cb ? `<b>${eur0(p.cb)} Cashback</b> von ${esc(p.off.brand)}, oben schon abgezogen: Kauf bis ${p.off.to}, registrieren bis ${p.off.regBy}.` : `<b>${esc(p.off.title || p.off.brand + " Cashback")}</b> läuft für dieses Gerät, der Betrag für dieses Modell ist unbekannt.`} <a href="#o-${esc(p.off.id)}">Aktion ansehen</a></span></div>` : "";
   const sets = p.groups.map(g => { const x = g.best, eff = x.accessoryEffective; return `<div class="xd set">${I.set}<span><b>Set-Deal bei ${esc(storeName(x.s))}:</b> ${esc(g.accessory)} im selben Warenkorb für ${money(eff)} statt ${money(round2(eff + x.discount))}${x.validTo ? `, bis ${esc(x.validTo)}` : ""}${g.count > 1 ? `; ${g.count} Märkte haben das Set` : ""}. Nicht im Preis oben.</span></div>`; }).join("");
   const extras = p.extras.map(x => `<div class="xd">${I.gift}<span><b>${esc(x.title)}</b>${x.brand ? ` (${esc(x.brand)})` : ""}: ${esc(firstSentence(x.text, 120))}${x.buyTo ? ` Kauf bis ${dmy(x.buyTo)}.` : ""} <a href="#o-${esc(x.id)}">Details</a></span></div>`).join("");
-  return `${stores ? `<div class="xh">Märkte im Umkreis von ${p.radius} km${p.cb ? ", Preise ohne Cashback" : ""}</div>${stores}` : `<div class="xh">Kein Markt im Umkreis von ${p.radius} km hat das Gerät.</div>`}
+  return `${stores ? `<div class="xh">Märkte im Umkreis von ${p.radius} km, günstigste zuerst${p.cb ? ", ohne Cashback" : ""}</div>${stores}` : `<div class="xh">Kein Markt im Umkreis von ${p.radius} km hat das Gerät.</div>`}
     <div class="xh">Versand, günstigste zuerst${p.cb ? ", ohne Cashback" : ""}</div>${shippers || `<div class="xr"><div class="s">niemand verschickt gerade</div></div>`}
     ${(cash || sets || extras) ? `<div class="xh">Aktionen</div>${cash}${sets}${extras}` : ""}
     <div class="xact"><button class="btn small" onclick="go('p-${p.webcode}')">Alle Details und Preisverlauf</button></div>`;
@@ -527,7 +527,7 @@ function renderProduct(wc) {
     ${alertCard(p)}
     <div class="sec"><h2>Preisverlauf</h2><span class="hint">${p.hist.length} ${p.hist.length === 1 ? "Tag" : "Tage"}, bester Preis je Weg${p.cb ? ", ohne Cashback" : ""}</span></div>
     <div class="card chart">${chart(p, 160)}<div class="leg"><span><i style="background:var(--blue)"></i>Versand</span><span><i style="background:var(--green)"></i>Abholung ≤ ${p.radius} km</span>${p.hist.some(h => h.display != null) || p.disp ? `<span><i class="dash"></i>Aussteller</span>` : ""}${p.target != null ? `<span><i style="background:var(--line-2);height:1px"></i>Zielpreis ${eur0(p.target)}${p.cb ? " + Cashback" : ""}</span>` : ""}</div>${p.hist.some(h => h.display != null) || p.disp ? `<div class="note" style="border-top:0;padding:6px 0 2px">Neugeräte in den Linien, Aussteller gestrichelt daneben: sie zählen nicht als Bestpreis.</div>` : ""}</div>
-    <div class="sec"><h2>Abholung im Umkreis</h2><span class="hint">${p.inR.length ? `${p.inR.length} ${p.inR.length === 1 ? "Markt" : "Märkte"}, nach Entfernung` : `${p.radius} km`}</span></div>
+    <div class="sec"><h2>Abholung im Umkreis</h2><span class="hint">${p.inR.length ? `${p.inR.length} ${p.inR.length === 1 ? "Markt" : "Märkte"}, günstigste zuerst` : `${p.radius} km`}</span></div>
     <div class="grp">${p.inR.map(o => storeCard(o, "pick")).join("") || `<div class="card note">Kein Markt im Umkreis von ${p.radius} km hat das Gerät.</div>`}</div>
     <p class="foot left">Auf expert.de wählst du den Markt mit der <b>PLZ</b>; der Link öffnet die Produktseite direkt mit diesem Markt.</p>
     <div class="sec"><h2>Versand</h2><span class="hint">günstigster zuerst</span></div>

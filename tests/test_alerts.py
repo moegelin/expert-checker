@@ -81,6 +81,15 @@ class AlertsTest(unittest.TestCase):
         self.assertEqual(item["id"], f"2026-11-23T15:40:00Z:price:{PHILIPS}:{RANGSDORF}")
         self.assertEqual(self.file()["state"]["cooldowns"], {f"price:{PHILIPS}": "2026-11-23T15:40:00Z"})
 
+    def test_label_that_is_only_the_webcode_gives_way_to_the_scanned_name(self):
+        rec = record(pickup=2095, label=PHILIPS)
+        rec["name"] = "65OLED951 OLED TV"
+        self.run_rules(rec)
+        later = record(pickup=2045, scan_time=T0 + timedelta(hours=2), label=PHILIPS)
+        later["name"] = "65OLED951 OLED TV"
+        self.run_rules(later, T0 + timedelta(hours=2))
+        self.assertEqual(self.ntfy.sent[-1][1], "65OLED951 OLED TV: 2 045 € pickup (was 2 095 €) · ESC Rangsdorf, 25 km")
+
     def test_shipped_path_when_it_is_the_lower_total(self):
         self.run_rules(record(shipped=2428.9, pickup=None))
         self.run_rules(record(shipped=2174.9, pickup=None, scan_time=T0 + timedelta(hours=2)), T0 + timedelta(hours=2))
