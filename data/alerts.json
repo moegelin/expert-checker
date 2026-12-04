@@ -439,13 +439,24 @@
       "text": "11128656509: 1 583,20 € shipped (was 1 799 €) · expert Media-Park  Steinfurt, 414 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_1907323",
       "sent": true
+    },
+    {
+      "id": "2026-12-04T07:46:24Z:price:11128656509:e_36405583",
+      "time": "2026-12-04T07:46:24Z",
+      "kind": "price",
+      "webcode": "11128656509",
+      "storeId": "e_36405583",
+      "title": "Price drop",
+      "text": "11128656509: 1 633,61 € shipped (was 1 675,63 €) · expert Coesfeld Hansestraße, 429 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_36405583",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
       "price:11128346052": "2026-12-02T19:43:02Z",
       "price:11128258791": "2026-11-28T09:42:52Z",
-      "price:11128656509": "2026-12-03T17:42:47Z"
+      "price:11128656509": "2026-12-04T07:46:24Z"
     },
     "prices": {
       "11128346052": {
@@ -475,22 +486,22 @@
         "scan": "2026-11-24T17:42:40Z"
       },
       "11128656509": {
-        "total": 1675.63,
+        "total": 1633.61,
         "path": "shipped",
-        "storeId": "e_1907323",
-        "distanceKm": 414.4,
+        "storeId": "e_36405583",
+        "distanceKm": 429.2,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-04T06:09:26Z"
+        "scan": "2026-12-04T07:46:24Z"
       },
       "11128258791": {
         "total": 1278.9,
         "path": "shipped",
-        "storeId": "e_34627162",
-        "distanceKm": 4.3,
+        "storeId": "e_1907435",
+        "distanceKm": 442.0,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-03T19:44:50Z"
+        "scan": "2026-12-04T07:46:24Z"
       }
     },
     "target": {},
