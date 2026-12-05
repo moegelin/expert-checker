@@ -461,12 +461,23 @@
       "text": "OLED65G69LS OLED TV: 1 583,20 € shipped (was 1 633,61 €) · expert Media-Park  Steinfurt, 414 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_1907323",
       "sent": true
+    },
+    {
+      "id": "2026-12-05T09:49:19Z:price:11128258791:e_2879130",
+      "time": "2026-12-05T09:49:19Z",
+      "kind": "price",
+      "webcode": "11128258791",
+      "storeId": "e_2879130",
+      "title": "Price drop",
+      "text": "65C89L SQD-Mini LED TV: 1 199 € shipped (was 1 278,90 €) · Online-Shop",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128258791-65c89l-sqd-mini-led-tv.html?branch_id=e_2879130",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
       "price:11128346052": "2026-12-02T19:43:02Z",
-      "price:11128258791": "2026-11-28T09:42:52Z",
+      "price:11128258791": "2026-12-05T09:49:19Z",
       "price:11128656509": "2026-12-04T17:42:55Z"
     },
     "prices": {
@@ -503,16 +514,16 @@
         "distanceKm": 429.2,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-05T07:47:16Z"
+        "scan": "2026-12-05T09:49:19Z"
       },
       "11128258791": {
-        "total": 1278.9,
+        "total": 1199,
         "path": "shipped",
-        "storeId": "e_15526159",
-        "distanceKm": 180.2,
+        "storeId": "e_2879130",
+        "distanceKm": null,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-05T07:47:16Z"
+        "scan": "2026-12-05T09:49:19Z"
       }
     },
     "target": {},
