@@ -488,7 +488,7 @@
         "distanceKm": 4.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-04T19:46:49Z"
+        "scan": "2026-12-05T19:43:06Z"
       },
       "11128378730": {
         "total": 3278.9,
@@ -514,16 +514,16 @@
         "distanceKm": 429.2,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-05T17:45:51Z"
+        "scan": "2026-12-05T19:43:06Z"
       },
       "11128258791": {
         "total": 1199,
         "path": "shipped",
-        "storeId": "e_2879130",
-        "distanceKm": null,
+        "storeId": "e_34627162",
+        "distanceKm": 4.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-05T17:45:51Z"
+        "scan": "2026-12-05T19:43:06Z"
       }
     },
     "target": {},
