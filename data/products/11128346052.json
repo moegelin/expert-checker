@@ -12,19 +12,19 @@
   "alertMode": "every",
   "watchSets": true,
   "role": "watch",
-  "lastScan": "2026-12-05T06:07:36Z",
+  "lastScan": "2026-12-05T07:47:16Z",
   "scan": {
-    "time": "2026-12-05T06:07:36Z",
+    "time": "2026-12-05T07:47:16Z",
     "stores": 345,
-    "withOffer": 11,
+    "withOffer": 12,
     "failed": 0,
-    "unknown": 215,
-    "vanished": 215,
+    "unknown": 214,
+    "vanished": 0,
     "dropped": 0,
-    "incomplete": true,
+    "incomplete": false,
     "retried": false,
     "cacheLevels": {
-      "MOST_RECENT": 11
+      "MOST_RECENT": 12
     },
     "failedStores": [],
     "failedAgain": 0
@@ -311,8 +311,8 @@
       "totalPickup": null,
       "distanceKm": 180.2,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:07:38Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:17Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_17314681",
@@ -1904,8 +1904,8 @@
       "totalPickup": null,
       "distanceKm": 133.9,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:07:58Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:26Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_1907367",
@@ -2015,8 +2015,8 @@
       "totalPickup": null,
       "distanceKm": 380.6,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:07:58Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:27Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_1907423",
@@ -2069,8 +2069,8 @@
       "totalPickup": null,
       "distanceKm": 385.2,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:07:59Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:27Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_1907435",
@@ -2389,8 +2389,8 @@
       "totalPickup": null,
       "distanceKm": 509.2,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:08:02Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:29Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_2144945",
@@ -2679,19 +2679,19 @@
     },
     {
       "storeId": "e_24135176",
-      "price": 2379.99,
+      "price": 2324.98,
       "shipping": 79.9,
       "codeDiscount": 0,
       "codeTitle": null,
       "onlineStock": 2,
       "storeStock": 2,
       "displayType": null,
-      "totalShipped": 2459.89,
+      "totalShipped": 2404.88,
       "totalPickup": null,
       "distanceKm": 485.5,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:08:05Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:30Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_2426079",
@@ -3208,22 +3208,19 @@
     },
     {
       "storeId": "e_2879130",
-      "price": 2379.99,
+      "price": 2324.98,
       "shipping": 0,
       "codeDiscount": 0,
       "codeTitle": null,
       "onlineStock": 2,
       "storeStock": 0,
       "displayType": null,
-      "totalShipped": 2379.99,
+      "totalShipped": 2324.98,
       "totalPickup": null,
       "distanceKm": null,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-04T19:47:34Z",
-      "seen": "2026-12-04T19:46:49Z",
-      "unknown": true,
-      "unknownSince": "2026-12-05T06:07:36Z",
-      "unknownReason": "missing"
+      "cachedOn": "2026-12-05T07:47:35Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_2917802",
@@ -3637,8 +3634,8 @@
       "totalPickup": 2249,
       "distanceKm": 50.3,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:08:09Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:33Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_32472581",
@@ -3653,8 +3650,8 @@
       "totalPickup": 2249,
       "distanceKm": 24.7,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:08:09Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:33Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_32667526",
@@ -3878,8 +3875,8 @@
       "totalPickup": null,
       "distanceKm": 329.4,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:08:10Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:34Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_36986844",
@@ -4054,19 +4051,19 @@
     },
     {
       "storeId": "e_39800614",
-      "price": 2280.95,
+      "price": 2279.95,
       "shipping": 79.9,
       "codeDiscount": 0,
       "codeTitle": null,
       "onlineStock": 1,
       "storeStock": 1,
       "displayType": "Aussteller",
-      "totalShipped": 2360.85,
+      "totalShipped": 2359.85,
       "totalPickup": null,
       "distanceKm": 484.3,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:08:10Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:34Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_39962719",
@@ -4195,8 +4192,8 @@
       "totalPickup": null,
       "distanceKm": 214.5,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-05T06:08:11Z",
-      "seen": "2026-12-05T06:07:36Z"
+      "cachedOn": "2026-12-05T07:47:34Z",
+      "seen": "2026-12-05T07:47:16Z"
     },
     {
       "storeId": "e_40886826",
@@ -4386,7 +4383,7 @@
   ],
   "sets": [],
   "setsScan": {
-    "time": "2026-12-05T06:07:36Z",
+    "time": "2026-12-05T07:47:16Z",
     "stores": 226,
     "withSet": 0,
     "failed": 0
