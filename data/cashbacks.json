@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:07:36Z",
+  "updated": "2026-12-05T11:42:43Z",
   "promotions": {
     "e_3157": {
       "id": "e_3157",
@@ -13,14 +13,14 @@
       "buyTo": "2026-12-31",
       "registerFrom": null,
       "registerBy": null,
-      "articleCount": 11935,
+      "articleCount": 12131,
       "watched": [
         "11128258791",
         "11128346052",
         "11128656509"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-05T06:07:36Z",
+      "lastSeen": "2026-12-05T11:42:43Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -44,7 +44,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-05T06:07:36Z",
+      "lastSeen": "2026-12-05T11:42:43Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -66,7 +66,7 @@
       "articleCount": 87,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-05T06:07:36Z",
+      "lastSeen": "2026-12-05T11:42:43Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -90,7 +90,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-05T06:07:36Z",
+      "lastSeen": "2026-12-05T11:42:43Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -112,7 +112,7 @@
       "articleCount": 4,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-05T06:07:36Z",
+      "lastSeen": "2026-12-05T11:42:43Z",
       "active": true,
       "sameInvoice": false,
       "amountSource": "pdf",
@@ -196,7 +196,7 @@
       "articleCount": 8,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-05T06:07:36Z",
+      "lastSeen": "2026-12-05T11:42:43Z",
       "active": true,
       "sameInvoice": true,
       "amountSource": "pdf",
@@ -273,7 +273,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128376730-k85xr75m2pb-bravia-7-ii-rgb-led.html",
           "watched": false,
-          "price": 2799,
+          "price": 2669,
           "priceSource": "online"
         },
         {
@@ -288,8 +288,8 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128377730-k98xr75m2pb-bravia-7-ii-rgb-led.html",
           "watched": false,
-          "price": 4349,
-          "priceSource": "online"
+          "price": null,
+          "priceSource": null
         },
         {
           "articleId": "e_974292",
@@ -421,7 +421,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-12-01T17:45:06Z",
-      "lastSeen": "2026-12-05T06:07:36Z",
+      "lastSeen": "2026-12-05T11:42:43Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
