@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:44:37Z",
+  "updated": "2026-12-08T11:45:07Z",
   "promotions": {
     "e_3157": {
       "id": "e_3157",
@@ -13,13 +13,13 @@
       "buyTo": "2026-12-31",
       "registerFrom": null,
       "registerBy": null,
-      "articleCount": 12059,
+      "articleCount": 11923,
       "watched": [
         "11128258791",
         "11128656509"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-08T05:44:37Z",
+      "lastSeen": "2026-12-08T11:45:07Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -43,7 +43,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-08T05:44:37Z",
+      "lastSeen": "2026-12-08T11:45:07Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -65,7 +65,7 @@
       "articleCount": 87,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-08T05:44:37Z",
+      "lastSeen": "2026-12-08T11:45:07Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -89,7 +89,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-08T05:44:37Z",
+      "lastSeen": "2026-12-08T11:45:07Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -195,7 +195,7 @@
       "articleCount": 8,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-08T05:44:37Z",
+      "lastSeen": "2026-12-08T11:45:07Z",
       "active": true,
       "sameInvoice": true,
       "amountSource": "pdf",
@@ -212,7 +212,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128360730-k-65xr8m25b-bravia-8-ii-oled-tv.html",
           "watched": false,
-          "price": 2049,
+          "price": 2108.9,
           "priceSource": "online"
         },
         {
@@ -227,7 +227,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128361730-k-55xr8m25bp-bravia-8-ii-oled-tv.html",
           "watched": false,
-          "price": 1699,
+          "price": 1758.9,
           "priceSource": "online"
         },
         {
@@ -242,7 +242,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128373730-k55xr79m2b-bravia-7-ii-rgb-led.html",
           "watched": false,
-          "price": 1524,
+          "price": 1583.9,
           "priceSource": "online"
         },
         {
@@ -257,7 +257,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128374730-k65xr79m2b-bravia-7-ii-rgb-led.html",
           "watched": false,
-          "price": 1659,
+          "price": 1718.9,
           "priceSource": "online"
         },
         {
@@ -272,7 +272,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128376730-k85xr75m2pb-bravia-7-ii-rgb-led.html",
           "watched": false,
-          "price": 2649,
+          "price": 2728.9,
           "priceSource": "online"
         },
         {
@@ -302,7 +302,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128402730-k50xr79m2pb-bravia-7-ii-true-rgb-tv.html",
           "watched": false,
-          "price": 1549,
+          "price": 1608.9,
           "priceSource": "online"
         },
         {
@@ -317,7 +317,7 @@
           "source": "pdf",
           "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128403730-k75xr79m2pb-bravia-7-ii-true-rgb-tv.html",
           "watched": false,
-          "price": 2349,
+          "price": 2408.9,
           "priceSource": "online"
         }
       ],
@@ -420,7 +420,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-12-01T17:45:06Z",
-      "lastSeen": "2026-12-08T05:44:37Z",
+      "lastSeen": "2026-12-08T11:45:07Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
