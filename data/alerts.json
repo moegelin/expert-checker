@@ -494,24 +494,35 @@
       "text": "run aborted: prices: RateLimitedError: /api/pricepds: still 429 after 6 waits; prices failed: RateLimitedError: /api/pricepds: still 429 after 6 waits",
       "url": null,
       "sent": true
+    },
+    {
+      "id": "2026-12-08T19:46:27Z:price:11128346052:e_34627162",
+      "time": "2026-12-08T19:46:27Z",
+      "kind": "price",
+      "webcode": "11128346052",
+      "storeId": "e_34627162",
+      "title": "Price drop",
+      "text": "Philips 65OLED951: 2 599 € shipped (was 2 659,85 €) · ESC Berlin, 4 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128346052-65oled951-oled-tv.html?branch_id=e_34627162",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
-      "price:11128346052": "2026-12-02T19:43:02Z",
+      "price:11128346052": "2026-12-08T19:46:27Z",
       "price:11128258791": "2026-12-05T09:49:19Z",
       "price:11128656509": "2026-12-07T15:47:44Z",
       "failure:run": "2026-12-07T17:44:03Z"
     },
     "prices": {
       "11128346052": {
-        "total": 2659.85,
+        "total": 2599,
         "path": "shipped",
-        "storeId": "e_29487094",
-        "distanceKm": 496.4,
+        "storeId": "e_34627162",
+        "distanceKm": 4.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-08T17:43:20Z"
+        "scan": "2026-12-08T19:46:27Z"
       },
       "11128378730": {
         "total": 3278.9,
@@ -542,11 +553,11 @@
       "11128258791": {
         "total": 1258.9,
         "path": "shipped",
-        "storeId": "e_40696704",
-        "distanceKm": 397.0,
+        "storeId": "e_34627162",
+        "distanceKm": 4.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-08T17:43:20Z"
+        "scan": "2026-12-08T19:46:27Z"
       }
     },
     "target": {},
