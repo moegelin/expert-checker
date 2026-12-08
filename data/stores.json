@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T09:43:18Z",
-  "count": 344,
+  "updated": "2026-12-08T09:43:26Z",
+  "count": 347,
   "location": {
     "zip": "14167",
     "lat": 52.5167,
@@ -4167,6 +4167,20 @@
       "distanceKm": 21.1
     },
     {
+      "id": "e_34511885",
+      "expId": "34511885",
+      "name": "expert klein",
+      "city": "Losheim am See",
+      "zip": "66679",
+      "street": "Haagstr. 60",
+      "lat": 49.5122525,
+      "lng": 6.7565872,
+      "online": false,
+      "canUseShop": true,
+      "decentralizedShop": true,
+      "distanceKm": 572.0
+    },
+    {
       "id": "e_34511886",
       "expId": "34511886",
       "name": "expert klein",
@@ -4191,7 +4205,7 @@
       "lng": 7.1374449,
       "online": false,
       "canUseShop": true,
-      "decentralizedShop": false,
+      "decentralizedShop": true,
       "distanceKm": 553.8
     },
     {
@@ -4517,6 +4531,20 @@
       "distanceKm": 484.3
     },
     {
+      "id": "e_39923995",
+      "expId": "39923995",
+      "name": "expert klein",
+      "city": "Kaiserslautern",
+      "zip": "67663",
+      "street": "Merkurstraße 57",
+      "lat": 49.4400771,
+      "lng": 7.7091827,
+      "online": false,
+      "canUseShop": true,
+      "decentralizedShop": true,
+      "distanceKm": 524.9
+    },
+    {
       "id": "e_39962719",
       "expId": "39962719",
       "name": "expert Walsrode",
@@ -4571,6 +4599,20 @@
       "canUseShop": true,
       "decentralizedShop": true,
       "distanceKm": 427.1
+    },
+    {
+      "id": "e_40696704",
+      "expId": "40696704",
+      "name": "expert klein",
+      "city": "Marktheidenfeld",
+      "zip": "97828",
+      "street": "Äußerer Ring 53",
+      "lat": 49.847773534643,
+      "lng": 9.6137746384582,
+      "online": false,
+      "canUseShop": true,
+      "decentralizedShop": true,
+      "distanceKm": 397.0
     },
     {
       "id": "e_40757250",
