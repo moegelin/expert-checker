@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:05:43Z",
+  "updated": "2026-12-09T17:43:20Z",
   "promotions": {
     "e_3157": {
       "id": "e_3157",
@@ -20,7 +20,7 @@
         "11128656509"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-09T12:05:43Z",
+      "lastSeen": "2026-12-09T17:43:20Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -31,8 +31,8 @@
       "id": "e_4066",
       "kind": "extra",
       "title": "100 Tage testen",
-      "text": "Philips Ambilight TV genießen & 100 Tage testen! Überzeuge Dich 100 Tage von den innovativen Smart TVs mit einzigartigem Ambilight. So funktioniert es: Kaufe bis zum 31.03.2027 ein teilnehmendes Aktionsgerät. Entscheidest Du dich dazu, das Gerät zurückzugeben, musst Du Dich innerhalb von 100 Tagen unter http://www.ambilight-tv-testen.com . Im Anschluss erhältst Du eine Bestätigungsmail mit dem inkludierten Link zum Rücksendeformular. Du erhältst nach Rückgabe den Kaufpreis zurück. Zu den Teilnahmebedingungen",
-      "url": "http://www.ambilight-tv-testen.com",
+      "text": "Philips Ambilight TV genießen & 100 Tage testen! Überzeuge Dich 100 Tage von den innovativen Smart TVs mit einzigartigem Ambilight. So funktioniert es: Kaufe bis zum 31.03.2027 ein teilnehmendes Aktionsgerät. Entscheidest Du dich dazu, das Gerät zurückzugeben, musst Du Dich innerhalb von 100 Tagen unter http://www.ambilight-tv-testen.com Im Anschluss erhältst Du eine Bestätigungsmail mit dem inkludierten Link zum Rücksendeformular. Du erhältst nach Rückgabe den Kaufpreis zurück. Bitte beachten, dass die Rückgabe im Rahmen der Philips-Aktion erfolgt und somit außerhalb des gesetzlichen Widerrufsrechts liegt. Da es sich hierbei nicht um einen gewöhnlichen Widerruf mit kostenfreiem Rückversand handelt, sind die Organisation des Rücktransports sowie die hierdurch entstehenden Kosten vom Kunden selbst zu tragen. Eine Übernahme oder Erstattung der Rücksendekosten ist in diesem Rahmen nicht vorgesehen. Zu den Teilnahmebedingungen",
+      "url": "http://www.ambilight-tv-testen.com/",
       "pdfUrl": "https://cdn.expert.de/a8/42/cf/570f44e0a78a9f2f8a7265be71025c9665/AL_Trial_Promo_Teilnahmebedingungen_2026_FINAL.pdf.pdf",
       "brand": "Philips",
       "buyFrom": null,
@@ -44,7 +44,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-09T12:05:43Z",
+      "lastSeen": "2026-12-09T17:43:20Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -66,7 +66,7 @@
       "articleCount": 87,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-09T12:05:43Z",
+      "lastSeen": "2026-12-09T17:43:20Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -90,7 +90,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-09T12:05:43Z",
+      "lastSeen": "2026-12-09T17:43:20Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -196,7 +196,7 @@
       "articleCount": 8,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-09T12:05:43Z",
+      "lastSeen": "2026-12-09T17:43:20Z",
       "active": true,
       "sameInvoice": true,
       "amountSource": "pdf",
@@ -421,7 +421,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-12-01T17:45:06Z",
-      "lastSeen": "2026-12-09T12:05:43Z",
+      "lastSeen": "2026-12-09T17:43:20Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
