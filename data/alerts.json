@@ -505,24 +505,46 @@
       "text": "Philips 65OLED951: 2 599 € shipped (was 2 659,85 €) · ESC Berlin, 4 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128346052-65oled951-oled-tv.html?branch_id=e_34627162",
       "sent": true
+    },
+    {
+      "id": "2026-12-09T07:49:33Z:price:11128346052:e_2879130",
+      "time": "2026-12-09T07:49:33Z",
+      "kind": "price",
+      "webcode": "11128346052",
+      "storeId": "e_2879130",
+      "title": "Price drop",
+      "text": "Philips 65OLED951: 2 549,95 € shipped (was 2 599 €) · Online-Shop",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128346052-65oled951-oled-tv.html?branch_id=e_2879130",
+      "sent": true
+    },
+    {
+      "id": "2026-12-09T07:49:33Z:price:11128258791:e_40696704",
+      "time": "2026-12-09T07:49:33Z",
+      "kind": "price",
+      "webcode": "11128258791",
+      "storeId": "e_40696704",
+      "title": "Price drop",
+      "text": "65C89L SQD-Mini LED TV: 1 248,90 € shipped (was 1 258,90 €) · expert klein Marktheidenfeld, 397 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128258791-65c89l-sqd-mini-led-tv.html?branch_id=e_40696704",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
-      "price:11128346052": "2026-12-08T19:46:27Z",
-      "price:11128258791": "2026-12-05T09:49:19Z",
+      "price:11128346052": "2026-12-09T07:49:33Z",
+      "price:11128258791": "2026-12-09T07:49:33Z",
       "price:11128656509": "2026-12-07T15:47:44Z",
       "failure:run": "2026-12-07T17:44:03Z"
     },
     "prices": {
       "11128346052": {
-        "total": 2599,
+        "total": 2549.95,
         "path": "shipped",
-        "storeId": "e_34627162",
-        "distanceKm": 4.3,
+        "storeId": "e_2879130",
+        "distanceKm": null,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-08T19:46:27Z"
+        "scan": "2026-12-09T07:49:33Z"
       },
       "11128378730": {
         "total": 3278.9,
@@ -542,22 +564,22 @@
         "scan": "2026-11-24T17:42:40Z"
       },
       "11128656509": {
-        "total": 1613.61,
+        "total": 1948.9,
         "path": "shipped",
-        "storeId": "e_36405583",
-        "distanceKm": 429.2,
+        "storeId": "e_2201255",
+        "distanceKm": 211.7,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-07T19:45:00Z"
+        "scan": "2026-12-09T07:49:33Z"
       },
       "11128258791": {
-        "total": 1258.9,
+        "total": 1248.9,
         "path": "shipped",
-        "storeId": "e_7841751",
-        "distanceKm": 386.4,
+        "storeId": "e_40696704",
+        "distanceKm": 397.0,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-09T05:43:08Z"
+        "scan": "2026-12-09T07:49:33Z"
       }
     },
     "target": {},
