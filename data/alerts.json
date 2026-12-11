@@ -560,6 +560,17 @@
       "text": "65C89L SQD-Mini LED TV: 1 199 € shipped (was 1 248,90 €) · expert THEINER Pocking, 458 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128258791-65c89l-sqd-mini-led-tv.html?branch_id=e_1907429",
       "sent": true
+    },
+    {
+      "id": "2026-12-11T07:42:58Z:failure:failure:run",
+      "time": "2026-12-11T07:42:58Z",
+      "kind": "failure",
+      "webcode": null,
+      "storeId": null,
+      "title": "expert-checker: scan failed",
+      "text": "run aborted: prices: RateLimitedError: /api/pricepds: still 429 after 6 waits; prices failed: RateLimitedError: /api/pricepds: still 429 after 6 waits",
+      "url": null,
+      "sent": true
     }
   ],
   "state": {
@@ -567,7 +578,7 @@
       "price:11128346052": "2026-12-09T07:49:33Z",
       "price:11128258791": "2026-12-11T05:43:40Z",
       "price:11128656509": "2026-12-10T13:43:14Z",
-      "failure:run": "2026-12-07T17:44:03Z"
+      "failure:run": "2026-12-11T07:42:58Z"
     },
     "prices": {
       "11128346052": {
@@ -603,7 +614,7 @@
         "distanceKm": null,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-11T05:43:40Z"
+        "scan": "2026-12-11T07:42:58Z"
       },
       "11128258791": {
         "total": 1199,
