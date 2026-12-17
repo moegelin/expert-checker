@@ -635,16 +635,16 @@
         "distanceKm": 81.0,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-17T05:43:22Z"
+        "scan": "2026-12-17T07:42:45Z"
       },
       "11128258791": {
         "total": 1199,
         "path": "shipped",
-        "storeId": "e_32472580",
-        "distanceKm": 50.3,
+        "storeId": "e_38998105",
+        "distanceKm": 366.8,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-17T05:43:22Z"
+        "scan": "2026-12-17T07:42:45Z"
       }
     },
     "target": {},
