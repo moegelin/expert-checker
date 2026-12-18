@@ -634,7 +634,7 @@
         "distanceKm": null,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-18T13:47:02Z"
+        "scan": "2026-12-18T15:42:54Z"
       },
       "11128258791": {
         "total": 1199,
@@ -643,7 +643,7 @@
         "distanceKm": 366.8,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-18T13:47:02Z"
+        "scan": "2026-12-18T15:42:54Z"
       }
     },
     "target": {},
