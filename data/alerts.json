@@ -604,11 +604,22 @@
       "text": "65C89L SQD-Mini LED TV: 1 128,90 € shipped (was 1 199 €) · expert Melle, 346 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128258791-65c89l-sqd-mini-led-tv.html?branch_id=e_36986844",
       "sent": true
+    },
+    {
+      "id": "2026-12-22T05:48:07Z:price:11128258791:e_1907185",
+      "time": "2026-12-22T05:48:07Z",
+      "kind": "price",
+      "webcode": "11128258791",
+      "storeId": "e_1907185",
+      "title": "Price drop",
+      "text": "65C89L SQD-Mini LED TV: 1 128,90 € shipped (was 1 199 €) · expert Bielinsky Bad Neuenahr-Ahrweiler, 487 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128258791-65c89l-sqd-mini-led-tv.html?branch_id=e_1907185",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
-      "price:11128258791": "2026-12-19T19:43:34Z"
+      "price:11128258791": "2026-12-22T05:48:07Z"
     },
     "prices": {
       "11128346052": {
@@ -640,20 +651,20 @@
       "11128656509": {
         "total": 1899,
         "path": "shipped",
-        "storeId": "e_2879130",
-        "distanceKm": null,
+        "storeId": "e_32110783",
+        "distanceKm": 81.0,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-21T19:43:20Z"
+        "scan": "2026-12-22T05:48:07Z"
       },
       "11128258791": {
-        "total": 1199,
+        "total": 1128.9,
         "path": "shipped",
-        "storeId": "e_25254885",
-        "distanceKm": 164.0,
+        "storeId": "e_1907185",
+        "distanceKm": 486.8,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-21T19:43:20Z"
+        "scan": "2026-12-22T05:48:07Z"
       }
     },
     "target": {},
