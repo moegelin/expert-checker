@@ -626,11 +626,22 @@
       "text": "65C89L SQD-Mini LED TV: 1 128,90 € shipped (was 1 199 €) · expert Bielinsky Bad Neuenahr-Ahrweiler, 487 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128258791-65c89l-sqd-mini-led-tv.html?branch_id=e_1907185",
       "sent": true
+    },
+    {
+      "id": "2026-12-23T17:44:11Z:price:11128258791:e_1907185",
+      "time": "2026-12-23T17:44:11Z",
+      "kind": "price",
+      "webcode": "11128258791",
+      "storeId": "e_1907185",
+      "title": "Price drop",
+      "text": "65C89L SQD-Mini LED TV: 1 128,90 € shipped (was 1 199 €) · expert Bielinsky Bad Neuenahr-Ahrweiler, 487 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128258791-65c89l-sqd-mini-led-tv.html?branch_id=e_1907185",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
-      "price:11128258791": "2026-12-23T09:44:31Z"
+      "price:11128258791": "2026-12-23T17:44:11Z"
     },
     "prices": {
       "11128346052": {
@@ -662,20 +673,20 @@
       "11128656509": {
         "total": 1899,
         "path": "shipped",
-        "storeId": "e_13068209",
-        "distanceKm": 319.3,
+        "storeId": "e_24993632",
+        "distanceKm": 451.7,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-23T15:43:13Z"
+        "scan": "2026-12-23T17:44:11Z"
       },
       "11128258791": {
-        "total": 1199,
+        "total": 1128.9,
         "path": "shipped",
-        "storeId": "e_31343294",
-        "distanceKm": 194.1,
+        "storeId": "e_1907185",
+        "distanceKm": 486.8,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-23T13:44:11Z"
+        "scan": "2026-12-23T17:44:11Z"
       }
     },
     "target": {},
