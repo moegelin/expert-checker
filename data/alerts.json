@@ -673,11 +673,11 @@
       "11128656509": {
         "total": 1899,
         "path": "shipped",
-        "storeId": "e_27509128",
-        "distanceKm": 537.4,
+        "storeId": "e_1907316",
+        "distanceKm": 336.2,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-24T11:50:15Z"
+        "scan": "2026-12-24T13:53:59Z"
       },
       "11128258791": {
         "total": 1199,
@@ -686,7 +686,7 @@
         "distanceKm": 4.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-24T11:50:15Z"
+        "scan": "2026-12-24T13:53:59Z"
       }
     },
     "target": {},
