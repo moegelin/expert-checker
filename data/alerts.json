@@ -637,11 +637,23 @@
       "text": "65C89L SQD-Mini LED TV: 1 128,90 € shipped (was 1 199 €) · expert Bielinsky Bad Neuenahr-Ahrweiler, 487 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128258791-65c89l-sqd-mini-led-tv.html?branch_id=e_1907185",
       "sent": true
+    },
+    {
+      "id": "2026-12-25T09:42:51Z:price:11128656509:e_2552963",
+      "time": "2026-12-25T09:42:51Z",
+      "kind": "price",
+      "webcode": "11128656509",
+      "storeId": "e_2552963",
+      "title": "Price drop",
+      "text": "OLED65G69LS OLED TV: 1 897,80 € shipped (was 1 899 €) · expert Neuss, 481 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_2552963",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
-      "price:11128258791": "2026-12-23T17:44:11Z"
+      "price:11128258791": "2026-12-23T17:44:11Z",
+      "price:11128656509": "2026-12-25T09:42:51Z"
     },
     "prices": {
       "11128346052": {
@@ -671,13 +683,13 @@
         "scan": "2026-11-24T17:42:40Z"
       },
       "11128656509": {
-        "total": 1899,
-        "path": "pickup",
-        "storeId": "e_32472581",
-        "distanceKm": 24.7,
+        "total": 1897.8,
+        "path": "shipped",
+        "storeId": "e_2552963",
+        "distanceKm": 480.6,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-24T15:53:36Z"
+        "scan": "2026-12-25T09:42:51Z"
       },
       "11128258791": {
         "total": 1199,
@@ -686,7 +698,7 @@
         "distanceKm": 4.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-25T07:45:03Z"
+        "scan": "2026-12-25T09:42:51Z"
       }
     },
     "target": {},
