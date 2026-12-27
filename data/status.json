@@ -1,11 +1,13 @@
 {
-  "lastRun": "2026-12-27T09:44:27Z",
-  "berlinTime": "2026-12-27 10:44",
+  "lastRun": "2026-12-27T11:46:54Z",
+  "berlinTime": "2026-12-27 12:46",
   "event": "schedule",
   "network": "mobile",
   "runner": "termux",
   "aborted": null,
-  "warnings": [],
+  "warnings": [
+    "pull failed: fatal: unable to access 'https://github.com/moegelin/expert-checker.git/': OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0"
+  ],
   "steps": {
     "stores": {
       "lastAttempt": "2026-12-22T09:42:41Z",
@@ -18,16 +20,16 @@
       "calls": 1
     },
     "prices": {
-      "lastAttempt": "2026-12-27T09:44:27Z",
+      "lastAttempt": "2026-12-27T11:46:54Z",
       "ok": true,
       "error": null,
       "products": 3,
-      "withOffer": 575,
-      "unknown": 26,
+      "withOffer": 516,
+      "unknown": 85,
       "incomplete": [],
       "articleErrors": {},
-      "lastRun": "2026-12-27T09:44:27Z",
-      "calls": 1067
+      "lastRun": "2026-12-27T11:46:54Z",
+      "calls": 1102
     },
     "sets": {
       "lastAttempt": "2026-12-27T07:57:27Z",
@@ -42,7 +44,7 @@
       "calls": 601
     },
     "cashback": {
-      "lastAttempt": "2026-12-27T05:50:15Z",
+      "lastAttempt": "2026-12-27T11:46:54Z",
       "ok": true,
       "error": null,
       "indexed": 77,
@@ -53,16 +55,15 @@
       "articleLookups": 0,
       "priceLookups": 8,
       "warnings": [],
-      "lastRun": "2026-12-27T05:50:15Z",
+      "lastRun": "2026-12-27T11:46:54Z",
       "calls": 9
     }
   },
   "skipped": [
     "stores",
-    "sets",
-    "cashback"
+    "sets"
   ],
-  "calls": 1067,
+  "calls": 1111,
   "alerts": [],
-  "durationS": 745.7
+  "durationS": 3316.3
 }
