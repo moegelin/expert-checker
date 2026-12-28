@@ -1,6 +1,6 @@
 {
-  "lastRun": "2026-12-28T13:48:58Z",
-  "berlinTime": "2026-12-28 14:48",
+  "lastRun": "2026-12-28T15:43:35Z",
+  "berlinTime": "2026-12-28 16:43",
   "event": "schedule",
   "network": "mobile",
   "runner": "termux",
@@ -18,15 +18,15 @@
       "calls": 1
     },
     "prices": {
-      "lastAttempt": "2026-12-28T13:48:58Z",
+      "lastAttempt": "2026-12-28T15:43:35Z",
       "ok": true,
       "error": null,
       "products": 3,
-      "withOffer": 515,
-      "unknown": 85,
+      "withOffer": 509,
+      "unknown": 91,
       "incomplete": [],
       "articleErrors": {},
-      "lastRun": "2026-12-28T13:48:58Z",
+      "lastRun": "2026-12-28T15:43:35Z",
       "calls": 1044
     },
     "sets": {
@@ -64,5 +64,5 @@
   ],
   "calls": 1044,
   "alerts": [],
-  "durationS": 644.3
+  "durationS": 107.2
 }
