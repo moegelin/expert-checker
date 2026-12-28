@@ -648,6 +648,28 @@
       "text": "OLED65G69LS OLED TV: 1 897,80 € shipped (was 1 899 €) · expert Neuss, 481 km",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_2552963",
       "sent": true
+    },
+    {
+      "id": "2026-12-28T05:47:03Z:cashback",
+      "time": "2026-12-28T05:47:03Z",
+      "kind": "cashback",
+      "webcode": null,
+      "storeId": null,
+      "title": "Cashback ends soon",
+      "text": "Ends in 3 days: Inklusive Streaming Content* (Samsung): amount unknown, buy until 2026-12-31",
+      "url": "https://samsung.de/madeforgermany",
+      "sent": true
+    },
+    {
+      "id": "2026-12-28T05:47:03Z:cashback",
+      "time": "2026-12-28T05:47:03Z",
+      "kind": "cashback",
+      "webcode": null,
+      "storeId": null,
+      "title": "Cashback ends soon",
+      "text": "Ends in 3 days: Assassin's Creed sichern! (Philips): amount unknown, buy until 2026-12-31, register by 2027-02-14, watched: 11128346052",
+      "url": "http://www.ambilight-bonus.com/",
+      "sent": true
     }
   ],
   "state": {
@@ -685,11 +707,11 @@
       "11128656509": {
         "total": 1897.8,
         "path": "shipped",
-        "storeId": "e_34567993",
-        "distanceKm": 237.8,
+        "storeId": "e_18271100",
+        "distanceKm": 257.8,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-27T19:43:21Z"
+        "scan": "2026-12-28T05:47:03Z"
       },
       "11128258791": {
         "total": 1199,
@@ -698,7 +720,7 @@
         "distanceKm": 4.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-27T19:43:21Z"
+        "scan": "2026-12-28T05:47:03Z"
       }
     },
     "target": {},
@@ -718,10 +740,12 @@
         "new": "2026-11-24T17:58:58Z"
       },
       "e_4093": {
-        "new": "2026-11-24T17:58:58Z"
+        "new": "2026-11-24T17:58:58Z",
+        "ending": "2026-12-28T05:47:03Z"
       },
       "e_4203": {
-        "new": "2026-11-24T17:58:58Z"
+        "new": "2026-11-24T17:58:58Z",
+        "ending": "2026-12-28T05:47:03Z"
       },
       "e_4288": {
         "new": "2026-11-24T17:58:58Z",
