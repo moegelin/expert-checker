@@ -1,8 +1,8 @@
 {
-  "lastRun": "2026-12-28T15:43:35Z",
-  "berlinTime": "2026-12-28 16:43",
+  "lastRun": "2026-12-28T17:42:53Z",
+  "berlinTime": "2026-12-28 18:42",
   "event": "schedule",
-  "network": "mobile",
+  "network": "wifi",
   "runner": "termux",
   "aborted": null,
   "warnings": [],
@@ -18,31 +18,31 @@
       "calls": 1
     },
     "prices": {
-      "lastAttempt": "2026-12-28T15:43:35Z",
+      "lastAttempt": "2026-12-28T17:42:53Z",
       "ok": true,
       "error": null,
       "products": 3,
-      "withOffer": 509,
-      "unknown": 91,
+      "withOffer": 484,
+      "unknown": 116,
       "incomplete": [],
       "articleErrors": {},
-      "lastRun": "2026-12-28T15:43:35Z",
+      "lastRun": "2026-12-28T17:42:53Z",
       "calls": 1044
     },
     "sets": {
-      "lastAttempt": "2026-12-28T09:42:42Z",
+      "lastAttempt": "2026-12-28T17:42:53Z",
       "ok": true,
       "error": null,
       "products": 3,
-      "stores": 601,
+      "stores": 600,
       "sets": 0,
       "failed": 0,
       "skipped": [],
-      "lastRun": "2026-12-28T09:42:42Z",
-      "calls": 601
+      "lastRun": "2026-12-28T17:42:53Z",
+      "calls": 600
     },
     "cashback": {
-      "lastAttempt": "2026-12-28T11:46:58Z",
+      "lastAttempt": "2026-12-28T17:42:53Z",
       "ok": true,
       "error": null,
       "indexed": 78,
@@ -53,16 +53,14 @@
       "articleLookups": 0,
       "priceLookups": 8,
       "warnings": [],
-      "lastRun": "2026-12-28T11:46:58Z",
+      "lastRun": "2026-12-28T17:42:53Z",
       "calls": 9
     }
   },
   "skipped": [
-    "stores",
-    "sets",
-    "cashback"
+    "stores"
   ],
-  "calls": 1044,
+  "calls": 1653,
   "alerts": [],
-  "durationS": 107.2
+  "durationS": 310.4
 }
