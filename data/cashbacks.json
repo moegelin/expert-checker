@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:08:23Z",
+  "updated": "2026-12-29T18:10:46Z",
   "promotions": {
     "e_3157": {
       "id": "e_3157",
@@ -20,7 +20,7 @@
         "11128656509"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-29T12:08:23Z",
+      "lastSeen": "2026-12-29T18:10:46Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -44,7 +44,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-29T12:08:23Z",
+      "lastSeen": "2026-12-29T18:10:46Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -66,7 +66,7 @@
       "articleCount": 87,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-29T12:08:23Z",
+      "lastSeen": "2026-12-29T18:10:46Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -90,7 +90,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-29T12:08:23Z",
+      "lastSeen": "2026-12-29T18:10:46Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
@@ -196,7 +196,7 @@
       "articleCount": 8,
       "watched": [],
       "firstSeen": "2026-11-24T17:58:58Z",
-      "lastSeen": "2026-12-29T12:08:23Z",
+      "lastSeen": "2026-12-29T18:10:46Z",
       "active": true,
       "sameInvoice": true,
       "amountSource": "pdf",
@@ -380,30 +380,6 @@
       ],
       "pdfLayout": "sony"
     },
-    "e_4296": {
-      "id": "e_4296",
-      "kind": "other",
-      "title": "6FACH PAYBACK °Punkte",
-      "text": "Jetzt noch mehr PAYBACK-Punkte sammeln: Beim Kauf dieses Artikels sammelst Du 6fach PAYBACK °Punkte. So funktioniert’s: Einfach Coupon vor dem Einkauf auf PAYBACK.de oder in der PAYBACK App per Klick aktivieren. Die Einlösung des Coupons erfolgt automatisch durch Vorlage der (mobilen) PAYBACK Karte beim Einkauf in der Filiale vor Ort oder im Online-Shop durch Eingabe der Payback Kundennummer beim Check-Out.",
-      "url": null,
-      "pdfUrl": null,
-      "brand": null,
-      "buyFrom": null,
-      "buyTo": null,
-      "registerFrom": null,
-      "registerBy": null,
-      "articleCount": 14,
-      "watched": [
-        "11128656509"
-      ],
-      "firstSeen": "2026-11-25T07:28:32Z",
-      "lastSeen": "2026-11-29T17:48:52Z",
-      "active": false,
-      "sameInvoice": null,
-      "amountSource": "none",
-      "devices": [],
-      "soundbars": []
-    },
     "e_4348": {
       "id": "e_4348",
       "kind": "extra",
@@ -421,7 +397,7 @@
         "11128346052"
       ],
       "firstSeen": "2026-12-01T17:45:06Z",
-      "lastSeen": "2026-12-29T12:08:23Z",
+      "lastSeen": "2026-12-29T18:10:46Z",
       "active": true,
       "sameInvoice": null,
       "amountSource": "none",
