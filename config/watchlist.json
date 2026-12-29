@@ -35,6 +35,13 @@
       "targetPrice": null,
       "alertMode": "every",
       "watchSets": true
+    },
+    {
+      "webcode": "11128529509",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128529509-oled65g59ls-aeu-oled-tv.html",
+      "targetPrice": null,
+      "alertMode": "every",
+      "watchSets": true
     }
   ]
 }
