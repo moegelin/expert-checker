@@ -12,9 +12,9 @@
   "alertMode": "every",
   "watchSets": true,
   "role": "watch",
-  "lastScan": "2026-12-29T05:50:12Z",
+  "lastScan": "2026-12-29T07:50:13Z",
   "scan": {
-    "time": "2026-12-29T05:50:12Z",
+    "time": "2026-12-29T07:50:13Z",
     "stores": 348,
     "withOffer": 11,
     "failed": 0,
@@ -55,8 +55,8 @@
       "totalPickup": null,
       "distanceKm": 180.2,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:15Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:16Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_1907363",
@@ -71,8 +71,8 @@
       "totalPickup": null,
       "distanceKm": 133.9,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:29Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:29Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_1907430",
@@ -87,8 +87,8 @@
       "totalPickup": null,
       "distanceKm": 385.2,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:31Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:32Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_20575054",
@@ -103,8 +103,8 @@
       "totalPickup": null,
       "distanceKm": 509.2,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:33Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:33Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_30553851",
@@ -119,8 +119,8 @@
       "totalPickup": null,
       "distanceKm": 405.5,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:41Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:41Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_32472580",
@@ -135,8 +135,8 @@
       "totalPickup": 2249,
       "distanceKm": 50.3,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:42Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:45Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_32472581",
@@ -151,8 +151,8 @@
       "totalPickup": 2249,
       "distanceKm": 24.7,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:43Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:42Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_36986843",
@@ -167,8 +167,8 @@
       "totalPickup": null,
       "distanceKm": 329.4,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:44Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:45Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_36986844",
@@ -183,40 +183,40 @@
       "totalPickup": null,
       "distanceKm": 345.6,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:44Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:45Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_39800614",
-      "price": 2579.95,
+      "price": 3079.95,
       "shipping": 49.9,
       "codeDiscount": 0,
       "codeTitle": null,
       "onlineStock": 1,
       "storeStock": 1,
       "displayType": "Aussteller",
-      "totalShipped": 2629.85,
+      "totalShipped": 3129.85,
       "totalPickup": null,
       "distanceKm": 484.3,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:46Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:47Z",
+      "seen": "2026-12-29T07:50:13Z"
     },
     {
       "storeId": "e_40847599",
-      "price": 2579.95,
+      "price": 3079.95,
       "shipping": 49.9,
       "codeDiscount": 0,
       "codeTitle": null,
       "onlineStock": 1,
       "storeStock": 1,
       "displayType": "Aussteller",
-      "totalShipped": 2629.85,
+      "totalShipped": 3129.85,
       "totalPickup": null,
       "distanceKm": 214.5,
       "cacheLevel": "MOST_RECENT",
-      "cachedOn": "2026-12-29T05:50:48Z",
-      "seen": "2026-12-29T05:50:12Z"
+      "cachedOn": "2026-12-29T07:50:46Z",
+      "seen": "2026-12-29T07:50:13Z"
     }
   ],
   "history": [
@@ -436,7 +436,7 @@
   ],
   "sets": [],
   "setsScan": {
-    "time": "2026-12-29T05:50:12Z",
+    "time": "2026-12-29T07:50:13Z",
     "stores": 11,
     "withSet": 0,
     "failed": 0
