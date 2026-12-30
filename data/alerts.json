@@ -674,7 +674,6 @@
   ],
   "state": {
     "cooldowns": {
-      "price:11128258791": "2026-12-23T17:44:11Z",
       "price:11128656509": "2026-12-25T09:42:51Z"
     },
     "prices": {
@@ -716,11 +715,11 @@
       "11128258791": {
         "total": 1199,
         "path": "shipped",
-        "storeId": "e_32472580",
-        "distanceKm": 50.3,
+        "storeId": "e_33961708",
+        "distanceKm": 151.3,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-30T17:12:47Z"
+        "scan": "2026-12-30T19:12:35Z"
       },
       "11128529509": {
         "total": 1548.9,
@@ -729,7 +728,7 @@
         "distanceKm": 329.4,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-30T17:12:47Z"
+        "scan": "2026-12-30T19:12:35Z"
       }
     },
     "target": {},
