@@ -670,11 +670,22 @@
       "text": "Ends in 3 days: Assassin's Creed sichern! (Philips): amount unknown, buy until 2026-12-31, register by 2027-02-14, watched: 11128346052",
       "url": "http://www.ambilight-bonus.com/",
       "sent": true
+    },
+    {
+      "id": "2027-01-01T07:54:54Z:price:11128656509:e_2879130",
+      "time": "2027-01-01T07:54:54Z",
+      "kind": "price",
+      "webcode": "11128656509",
+      "storeId": "e_2879130",
+      "title": "Price drop",
+      "text": "OLED65G69LS OLED TV: 1 849 € shipped (was 1 899 €) · Online-Shop",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_2879130",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
-      "price:11128656509": "2026-12-25T09:42:51Z"
+      "price:11128656509": "2027-01-01T07:54:54Z"
     },
     "prices": {
       "11128346052": {
@@ -704,13 +715,13 @@
         "scan": "2026-11-24T17:42:40Z"
       },
       "11128656509": {
-        "total": 1899,
+        "total": 1849,
         "path": "shipped",
-        "storeId": "e_13193164",
-        "distanceKm": 178.7,
+        "storeId": "e_2879130",
+        "distanceKm": null,
         "unknown": false,
         "cashback": null,
-        "scan": "2026-12-31T15:15:07Z"
+        "scan": "2027-01-01T07:54:54Z"
       },
       "11128258791": {
         "total": 1199,
@@ -719,7 +730,7 @@
         "distanceKm": 260.0,
         "unknown": false,
         "cashback": null,
-        "scan": "2027-01-01T05:18:42Z"
+        "scan": "2027-01-01T07:54:54Z"
       },
       "11128529509": {
         "total": 1548.9,
@@ -728,7 +739,7 @@
         "distanceKm": 329.4,
         "unknown": false,
         "cashback": null,
-        "scan": "2027-01-01T05:18:42Z"
+        "scan": "2027-01-01T07:54:54Z"
       }
     },
     "target": {},
