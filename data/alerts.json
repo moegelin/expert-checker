@@ -681,11 +681,23 @@
       "text": "OLED65G69LS OLED TV: 1 849 € shipped (was 1 899 €) · Online-Shop",
       "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128656509-oled65g69ls-oled-tv.html?branch_id=e_2879130",
       "sent": true
+    },
+    {
+      "id": "2027-01-02T07:52:23Z:price:11128529509:e_18323570",
+      "time": "2027-01-02T07:52:23Z",
+      "kind": "price",
+      "webcode": "11128529509",
+      "storeId": "e_18323570",
+      "title": "Price drop",
+      "text": "OLED65G59LS OLED TV: 1 480,86 € shipped (was 1 548,90 €) · expert Dinslaken, 467 km",
+      "url": "https://www.expert.de/shop/unsere-produkte/tv-audio/fernseher/lcd-led-fernseher/11128529509-oled65g59ls-aeu-oled-tv.html?branch_id=e_18323570",
+      "sent": true
     }
   ],
   "state": {
     "cooldowns": {
-      "price:11128656509": "2027-01-01T07:54:54Z"
+      "price:11128656509": "2027-01-01T07:54:54Z",
+      "price:11128529509": "2027-01-02T07:52:23Z"
     },
     "prices": {
       "11128346052": {
@@ -721,7 +733,7 @@
         "distanceKm": 111.2,
         "unknown": false,
         "cashback": null,
-        "scan": "2027-01-02T05:32:59Z"
+        "scan": "2027-01-02T07:52:23Z"
       },
       "11128258791": {
         "total": 1199,
@@ -730,16 +742,16 @@
         "distanceKm": 54.7,
         "unknown": false,
         "cashback": null,
-        "scan": "2027-01-02T05:32:59Z"
+        "scan": "2027-01-02T07:52:23Z"
       },
       "11128529509": {
-        "total": 1548.9,
+        "total": 1480.86,
         "path": "shipped",
-        "storeId": "e_40847599",
-        "distanceKm": 214.5,
+        "storeId": "e_18323570",
+        "distanceKm": 467.4,
         "unknown": false,
         "cashback": null,
-        "scan": "2027-01-02T05:32:59Z"
+        "scan": "2027-01-02T07:52:23Z"
       }
     },
     "target": {},
